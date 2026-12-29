@@ -1,0 +1,11 @@
+Important Commands and Their Uses
+Command	Purpose
+ipconfig	Displays basic IP configuration.
+ipconfig /all	Displays detailed adapter configuration, MAC address, DHCP and DNS information.
+ping 127.0.0.1	Tests the local TCP/IP stack.
+ ping 192.168.1.1
+	Tests connectivity to the default gateway.
+ping 8.8.8.8	Tests reachability to an external IP address.
+nslookup google.com	Tests DNS name resolution.
+tracert google.com	Displays the route to a destination.
+getmac	Displays MAC addresses of network interfaces.
